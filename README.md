@@ -136,8 +136,8 @@ The application will be available at `http://localhost:5001`
 - Password: admin
 
 ### Test User
-- Email: yash@gmail.com
-- Password: yash
+- Email: demo1@example.com
+- Password: demo1234
 
 ## API Endpoints
 

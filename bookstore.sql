@@ -98,7 +98,7 @@ CREATE TABLE `orders` (
 
 LOCK TABLES `orders` WRITE;
 /*!40000 ALTER TABLE `orders` DISABLE KEYS */;
-INSERT INTO `orders` VALUES (6,12,'To Kill a Mockingbird (x1), Harry Potter and the Philosopher\'s Stone (x1), Machine Learning (x1)',3,37,'guptasaanvi2005@gmail.com',7015714338,'2025-03-04 14:42:37'),(7,13,'1984 (x1), The Catcher in the Rye (x1)',2,21,'abc@gmail.com',7015714338,'2025-03-04 14:45:15'),(8,12,'',0,0,'guptasaanvi2005@gmail.com',7015714338,'2025-04-02 04:49:13'),(9,12,'To Kill a Mockingbird (x1), Harry Potter and the Philosopher\'s Stone (x1)',2,27,'guptasaanvi2005@gmail.com',7015714338,'2025-05-07 06:44:26'),(10,12,'1984 (x1), The Great Gatsby (x1)',2,25,'guptasaanvi2005@gmail.com',7015714338,'2025-05-07 06:54:12'),(11,12,'The Catcher in the Rye (x1), c++ (x2)',3,51,'guptasaanvi2005@gmail.com',7015714338,'2025-05-07 06:57:19'),(12,12,'Barbie (x1), Pride and Prejudice (x1), The Hobbit (x1)',3,32,'guptasaanvi2005@gmail.com',7015714338,'2025-05-19 03:15:56');
+INSERT INTO `orders` VALUES (6,12,'To Kill a Mockingbird (x1), Harry Potter and the Philosopher\'s Stone (x1), Machine Learning (x1)',3,37,'demo2@example.com',5550100002,'2025-03-04 14:42:37'),(7,13,'1984 (x1), The Catcher in the Rye (x1)',2,21,'demo3@example.com',5550100003,'2025-03-04 14:45:15'),(8,12,'',0,0,'demo2@example.com',5550100002,'2025-04-02 04:49:13'),(9,12,'To Kill a Mockingbird (x1), Harry Potter and the Philosopher\'s Stone (x1)',2,27,'demo2@example.com',5550100002,'2025-05-07 06:44:26'),(10,12,'1984 (x1), The Great Gatsby (x1)',2,25,'demo2@example.com',5550100002,'2025-05-07 06:54:12'),(11,12,'The Catcher in the Rye (x1), c++ (x2)',3,51,'demo2@example.com',5550100002,'2025-05-07 06:57:19'),(12,12,'Barbie (x1), Pride and Prejudice (x1), The Hobbit (x1)',3,32,'demo2@example.com',5550100002,'2025-05-19 03:15:56');
 /*!40000 ALTER TABLE `orders` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -193,7 +193,7 @@ CREATE TABLE `users` (
 
 LOCK TABLES `users` WRITE;
 /*!40000 ALTER TABLE `users` DISABLE KEYS */;
-INSERT INTO `users` VALUES (1,'Yash','yash@gmail.com','yash','Pune',1234512345,'M'),(12,'Saanvi Gupta','guptasaanvi2005@gmail.com','$2b$10$aL3GKPGG28tQZ4M61GPNR.NzPLofdoK1KqrHxn9QuNLTklpi/aINm','Ambala City',7015714338,'female'),(13,'ABC','abc@gmail.com','$2b$10$7yY4wYon4UpnnybtJxsX1eMmLREajurZ3MkYD3IDQUdaFZxwoJLs6','Patiala',8956789022,'male');
+INSERT INTO `users` VALUES (1,'Demo User 1','demo1@example.com','$2b$10$gwcpwTqYj2Dp.9M9rtKkGOQdB/hnXzXKtyOPmCy4mxd.voObVpNXK','Demo City',5550100001,'other'),(12,'Demo User 2','demo2@example.com','$2b$10$gwcpwTqYj2Dp.9M9rtKkGOQdB/hnXzXKtyOPmCy4mxd.voObVpNXK','Demo City',5550100002,'other'),(13,'Demo User 3','demo3@example.com','$2b$10$gwcpwTqYj2Dp.9M9rtKkGOQdB/hnXzXKtyOPmCy4mxd.voObVpNXK','Demo City',5550100003,'other');
 /*!40000 ALTER TABLE `users` ENABLE KEYS */;
 UNLOCK TABLES;
 /*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
