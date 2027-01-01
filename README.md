@@ -1,4 +1,4 @@
-# BookStore Web Application
+# LibraLink
 
 A full-featured online bookstore web application that allows users to browse, purchase, and manage their book collections. Built with Node.js, Express, and MySQL.
 
@@ -60,8 +60,8 @@ A full-featured online bookstore web application that allows users to browse, pu
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/abhinavsavarni/bookstore.git
-cd bookstore
+git clone https://github.com/abhinavsavarni/LibraLink.git
+cd LibraLink
 ```
 
 2. Install dependencies:
@@ -173,21 +173,9 @@ The application will be available at `http://localhost:5001`
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## Security Features
+## Security notes
 
-- JWT Authentication
-- Password Hashing with bcrypt
-- Secure Session Management
-- HTTPS Support
-- Input Validation
-- XSS Protection
-- CSRF Protection
-- Rate Limiting
-
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## Support
-
-For support, email your.email@example.com or create an issue in the repository. 
+- User passwords are hashed with bcrypt
+- Sign-in uses JWTs, or Google OAuth through Passport
+- Database, session and JWT secrets are read from `.env`
+- The bundled admin account is for local demos only. Change it before hosting the app anywhere.
